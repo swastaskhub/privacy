@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Business Hub</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:        #0f1117;
+      --surface:   #181c26;
+      --border:    #252b3b;
+      --gold:      #f5c542;
+      --gold-dim:  #c99e2b;
+      --green:     #2ecc71;
+      --text:      #e8eaf2;
+      --muted:     #7b839a;
+      --radius:    10px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      line-height: 1.75;
+      min-height: 100vh;
+    }
+
+    /* ── Top bar ── */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(15, 17, 23, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 0 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 60px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+    .logo-icon {
+      width: 32px; height: 32px;
+      background: var(--gold);
+      border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .logo-icon svg { width: 18px; height: 18px; }
+    .logo-text {
+      font-family: 'Sora', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .logo-text span { color: var(--gold); }
+
+    .badge {
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--muted);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    /* ── Hero ── */
+    .hero {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 64px 2rem 40px;
+    }
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 20px;
+    }
+    .hero-eyebrow::before {
+      content: '';
+      display: block;
+      width: 24px; height: 2px;
+      background: var(--gold);
+      border-radius: 2px;
+    }
+    .hero h1 {
+      font-family: 'Sora', sans-serif;
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--text);
+    }
+    .hero h1 em {
+      font-style: normal;
+      color: var(--gold);
+    }
+    .hero-meta {
+      margin-top: 16px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .meta-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .meta-chip .dot {
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--green);
+    }
+
+    /* ── TOC ── */
+    .toc-wrap {
+      max-width: 780px;
+      margin: 0 auto 48px;
+      padding: 0 2rem;
+    }
+    .toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--gold);
+      border-radius: var(--radius);
+      padding: 24px 28px;
+    }
+    .toc-title {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 16px;
+    }
+    .toc ol {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 6px 24px;
+      counter-reset: toc;
+    }
+    .toc ol li { counter-increment: toc; }
+    .toc ol li a {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 13px;
+      transition: color .2s;
+    }
+    .toc ol li a::before {
+      content: counter(toc, decimal-leading-zero);
+      font-size: 10px;
+      color: var(--gold-dim);
+      font-weight: 600;
+    }
+    .toc ol li a:hover { color: var(--gold); }
+
+    /* ── Content ── */
+    .content {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 2rem 80px;
+    }
+
+    .section {
+      margin-bottom: 48px;
+      scroll-margin-top: 80px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    .section-num {
+      flex-shrink: 0;
+      width: 36px; height: 36px;
+      border-radius: 8px;
+      background: rgba(245, 197, 66, 0.1);
+      border: 1px solid rgba(245, 197, 66, 0.25);
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Sora', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--gold);
+      margin-top: 2px;
+    }
+    .section h2 {
+      font-family: 'Sora', sans-serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.3;
+    }
+
+    .section p {
+      color: #a9afc5;
+      margin-bottom: 12px;
+    }
+    .section p:last-child { margin-bottom: 0; }
+
+    /* Data cards for lists */
+    .data-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .data-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 13px;
+      color: #a9afc5;
+    }
+    .data-card .icon {
+      flex-shrink: 0;
+      width: 20px; height: 20px;
+      background: rgba(245, 197, 66, 0.12);
+      border-radius: 5px;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .data-card .icon svg { width: 11px; height: 11px; }
+
+    /* Bullet list */
+    .bullet-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .bullet-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      color: #a9afc5;
+      font-size: 14px;
+    }
+    .bullet-list li::before {
+      content: '→';
+      color: var(--green);
+      font-size: 12px;
+      margin-top: 3px;
+      flex-shrink: 0;
+    }
+
+    /* Rights grid */
+    .rights-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .right-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      font-size: 13px;
+      color: #a9afc5;
+      position: relative;
+      overflow: hidden;
+    }
+    .right-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 3px; height: 100%;
+      background: var(--green);
+      border-radius: 2px 0 0 2px;
+    }
+    .right-card strong {
+      display: block;
+      color: var(--text);
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    /* Alert / notice box */
+    .notice {
+      background: rgba(46, 204, 113, 0.07);
+      border: 1px solid rgba(46, 204, 113, 0.2);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      font-size: 13px;
+      color: #a9afc5;
+      margin-top: 12px;
+    }
+    .notice-icon { font-size: 16px; flex-shrink: 0; margin-top: 1px; }
+
+    /* Divider */
+    .divider {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 40px 0;
+    }
+
+    /* Contact card */
+    .contact-card {
+      background: linear-gradient(135deg, rgba(245,197,66,0.08) 0%, rgba(46,204,113,0.05) 100%);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px;
+      display: flex;
+      gap: 24px;
+      align-items: flex-start;
+      flex-wrap: wrap;
+    }
+    .contact-card .contact-info { flex: 1; min-width: 200px; }
+    .contact-card h3 {
+      font-family: 'Sora', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+    .contact-card p { font-size: 13px; color: var(--muted); margin-bottom: 16px; }
+    .contact-links { display: flex; flex-direction: column; gap: 10px; }
+    .contact-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--text);
+      text-decoration: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 14px;
+      transition: border-color .2s, color .2s;
+      width: fit-content;
+    }
+    .contact-link:hover { border-color: var(--gold); color: var(--gold); }
+    .contact-link svg { width: 14px; height: 14px; opacity: .7; }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 2rem;
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    footer p { font-size: 12px; color: var(--muted); }
+    footer a { color: var(--gold); text-decoration: none; }
+
+    /* Scroll reveal */
+    .section { opacity: 0; transform: translateY(20px); transition: opacity .5s ease, transform .5s ease; }
+    .section.visible { opacity: 1; transform: translateY(0); }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 1.7rem; }
+      .contact-card { padding: 20px; }
+      .toc ol { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <a class="logo" href="https://onlinejob-pi.vercel.app/">
+    <div class="logo-icon">
+      <svg viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="2" y="2" width="6" height="6" rx="1.5" fill="#0f1117"/>
+        <rect x="10" y="2" width="6" height="6" rx="1.5" fill="#0f1117"/>
+        <rect x="2" y="10" width="6" height="6" rx="1.5" fill="#0f1117"/>
+        <rect x="10" y="10" width="6" height="6" rx="1.5" fill="#0f1117"/>
+      </svg>
+    </div>
+    <span class="logo-text">Business<span>Hub</span></span>
+  </a>
+  <span class="badge">Legal Document</span>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-eyebrow">Privacy Policy</div>
+  <h1>Your data, our <em>commitment</em></h1>
+  <div class="hero-meta">
+    <span class="meta-chip"><span class="dot"></span> Effective March 03, 2026</span>
+    <span class="meta-chip">11 Sections</span>
+    <span class="meta-chip">Online Business Hub</span>
+  </div>
+</section>
+
+<!-- Table of Contents -->
+<div class="toc-wrap">
+  <div class="toc">
+    <div class="toc-title">Contents</div>
+    <ol>
+      <li><a href="#s1">Information We Collect</a></li>
+      <li><a href="#s2">How We Use Your Information</a></li>
+      <li><a href="#s3">Sharing of Information</a></li>
+      <li><a href="#s4">Data Security</a></li>
+      <li><a href="#s5">Data Retention</a></li>
+      <li><a href="#s6">Cookies</a></li>
+      <li><a href="#s7">Your Rights</a></li>
+      <li><a href="#s8">Children's Privacy</a></li>
+      <li><a href="#s9">Third-Party Links</a></li>
+      <li><a href="#s10">Policy Changes</a></li>
+      <li><a href="#s11">Contact Us</a></li>
+    </ol>
+  </div>
+</div>
+
+<!-- Content -->
+<main class="content">
+
+  <!-- 1. Information We Collect -->
+  <div class="section" id="s1">
+    <div class="section-header">
+      <div class="section-num">01</div>
+      <h2>Information We Collect</h2>
+    </div>
+    <p>We collect two categories of information to operate and improve the platform:</p>
+
+    <p style="margin-top:16px; font-size:12px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--gold);">Personal Information</p>
+    <div class="data-grid">
+      <div class="data-card"><div class="icon"><svg viewBox="0 0 12 12" fill="none"><circle cx="6" cy="4" r="2.5" stroke="#f5c542" stroke-width="1.2"/><path d="M1 11c0-2.76 2.24-5 5-5s5 2.24 5 5" stroke="#f5c542" stroke-width="1.2" stroke-linecap="round"/></svg></div>Full name</div>
+      <div class="data-card"><div class="icon"><svg viewBox="0 0 12 12" fill="none"><rect x="1" y="2.5" width="10" height="7" rx="1.2" stroke="#f5c542" stroke-width="1.2"/><path d="M1 5l5 3 5-3" stroke="#f5c542" stroke-width="1.2"/></svg></div>Email address</div>
+      <div class="data-card"><div class="icon"><svg viewBox="0 0 12 12" fill="none"><rect x="3" y="1" width="6" height="10" rx="1.2" stroke="#f5c542" stroke-width="1.2"/><circle cx="6" cy="9" r=".7" fill="#f5c542"/></svg></div>Phone number</div>
+      <div class="data-card"><div class="icon"><svg viewBox="0 0 12 12" fill="none"><rect x="1" y="2" width="10" height="8" rx="1.2" stroke="#f5c542" stroke-width="1.2"/><path d="M4 5h4M4 7h2" stroke="#f5c542" stroke-width="1.2" stroke-linecap="round"/></svg></div>National ID Number</div>
+      <div class="data-card"><div class="icon"><svg viewBox="0 0 12 12" fill="none"><path d="M6 1l1.5 3.5H11l-2.8 2 1.1 3.5L6 8l-3.3 2 1.1-3.5L1 4.5h3.5z" stroke="#f5c542" stroke-width="1.2"/></svg></div>KRA PIN Number</div>
+      <div class="data-card"><div class="icon"><svg viewBox="0 0 12 12" fill="none"><rect x="2" y="3" width="8" height="6" rx="1" stroke="#f5c542" stroke-width="1.2"/><path d="M4 3V2a2 2 0 014 0v1" stroke="#f5c542" stroke-width="1.2"/></svg></div>Payment details</div>
+      <div class="data-card"><div class="icon"><svg viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="4.5" stroke="#f5c542" stroke-width="1.2"/><path d="M6 3.5v3l2 1" stroke="#f5c542" stroke-width="1.2" stroke-linecap="round"/></svg></div>Account credentials</div>
+    </div>
+
+    <p style="margin-top:20px; font-size:12px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--green);">Technical Information</p>
+    <ul class="bullet-list">
+      <li>IP address and browser / device information</li>
+      <li>Operating system details</li>
+      <li>Pages visited and activity logs</li>
+      <li>Cookies and similar tracking technologies</li>
+    </ul>
+  </div>
+
+  <hr class="divider" />
+
+  <!-- 2. How We Use Your Information -->
+  <div class="section" id="s2">
+    <div class="section-header">
+      <div class="section-num">02</div>
+      <h2>How We Use Your Information</h2>
+    </div>
+    <p>Your information is used exclusively to deliver, protect, and improve the Business Hub platform:</p>
+    <ul class="bullet-list">
+      <li>Create and manage your account</li>
+      <li>Verify your identity and prevent fraud</li>
+      <li>Process withdrawals and payments</li>
+      <li>Facilitate task allocation and service delivery</li>
+      <li>Communicate important updates and notifications</li>
+      <li>Improve our website and overall user experience</li>
+      <li>Comply with legal and regulatory requirements</li>
+    </ul>
+  </div>
+
+  <hr class="divider" />
+
+  <!-- 3. Sharing of Information -->
+  <div class="section" id="s3">
+    <div class="section-header">
+      <div class="section-num">03</div>
+      <h2>Sharing of Information</h2>
+    </div>
+    <div class="notice">
+      <span class="notice-icon">🔒</span>
+      <span>We do <strong style="color:#e8eaf2;">not</strong> sell, rent, or trade your personal information to any third party.</span>
+    </div>
+    <p style="margin-top:16px;">We may share your data only in limited circumstances:</p>
+    <ul class="bullet-list">
+      <li>Payment processing providers (to handle withdrawals and transactions)</li>
+      <li>Regulatory or government authorities when legally required</li>
+      <li>Professional advisers and auditors under strict confidentiality</li>
+      <li>Service providers who assist platform operations under confidentiality obligations</li>
+    </ul>
+  </div>
+
+  <hr class="divider" />
+
+  <!-- 4. Data Security -->
+  <div class="section" id="s4">
+    <div class="section-header">
+      <div class="section-num">04</div>
+      <h2>Data Security</h2>
+    </div>
+    <p>We implement reasonable administrative, technical, and physical safeguards designed to protect your information from unauthorized access, disclosure, alteration, or destruction.</p>
+    <p>No method of electronic transmission or storage is completely secure, so while we work hard to protect your data, we cannot guarantee absolute security.</p>
+  </div>
+
+  <hr class="divider" />
+
+  <!-- 5. Data Retention -->
+  <div class="section" id="s5">
+    <div class="section-header">
+      <div class="section-num">05</div>
+      <h2>Data Retention</h2>
+    </div>
+    <p>We retain your personal information only for as long as necessary to:</p>
+    <ul class="bullet-list">
+      <li>Provide our services</li>
+      <li>Meet legal, accounting, and reporting obligations</li>
+      <li>Resolve disputes</li>
+      <li>Enforce our agreements</li>
+    </ul>
+  </div>
+
+  <hr class="divider" />
+
+  <!-- 6. Cookies -->
+  <div class="section" id="s6">
+    <div class="section-header">
+      <div class="section-num">06</div>
+      <h2>Cookies</h2>
+    </div>
+    <p>Our website uses cookies and similar technologies to improve functionality, remember your preferences, and analyse platform performance.</p>
+    <p>You may disable cookies through your browser settings, though some platform features may not function correctly without them.</p>
+  </div>
+
+  <hr class="divider" />
+
+  <!-- 7. Your Rights -->
+  <div class="section" id="s7">
+    <div class="section-header">
+      <div class="section-num">07</div>
+      <h2>Your Rights</h2>
+    </div>
+    <p>Subject to applicable laws, you have the following rights regarding your personal data:</p>
+    <div class="rights-grid">
+      <div class="right-card"><strong>Access</strong>Request a copy of the personal information we hold about you.</div>
+      <div class="right-card"><strong>Correction</strong>Ask us to correct any inaccurate or incomplete information.</div>
+      <div class="right-card"><strong>Deletion</strong>Request deletion of your data where legally permissible.</div>
+      <div class="right-card"><strong>Withdraw Consent</strong>Opt out where processing is based on your consent.</div>
+      <div class="right-card"><strong>Objection</strong>Object to certain types of processing activities.</div>
+    </div>
+    <p style="margin-top:16px;">To exercise any of these rights, contact us using the details in Section 11.</p>
+  </div>
+
+  <hr class="divider" />
+
+  <!-- 8. Children's Privacy -->
+  <div class="section" id="s8">
+    <div class="section-header">
+      <div class="section-num">08</div>
+      <h2>Children's Privacy</h2>
+    </div>
+    <div class="notice">
+      <span class="notice-icon">⚠️</span>
+      <span>Our services are intended for individuals who are at least <strong style="color:#e8eaf2;">18 years old</strong>. We do not knowingly collect personal information from minors.</span>
+    </div>
+    <p style="margin-top:12px;">If we discover that we have collected information from a person under 18, we will take reasonable steps to delete that data promptly.</p>
+  </div>
+
+  <hr class="divider" />
+
+  <!-- 9. Third-Party Links -->
+  <div class="section" id="s9">
+    <div class="section-header">
+      <div class="section-num">09</div>
+      <h2>Third-Party Links</h2>
+    </div>
+    <p>Our platform may contain links to external websites. We are not responsible for the privacy practices, content, or security of those sites. We encourage you to review the privacy policies of any third-party sites you visit before submitting personal information.</p>
+  </div>
+
+  <hr class="divider" />
+
+  <!-- 10. Policy Changes -->
+  <div class="section" id="s10">
+    <div class="section-header">
+      <div class="section-num">10</div>
+      <h2>Changes to This Policy</h2>
+    </div>
+    <p>We may update this Privacy Policy from time to time. Changes will be posted on this page along with a revised <strong style="color:var(--gold);">Last Updated</strong> date. Continued use of the platform after any update constitutes your acceptance of the revised Policy.</p>
+  </div>
+
+  <hr class="divider" />
+
+  <!-- 11. Contact Us -->
+  <div class="section" id="s11">
+    <div class="section-header">
+      <div class="section-num">11</div>
+      <h2>Contact Us</h2>
+    </div>
+    <p>For questions, concerns, or requests related to this Privacy Policy, reach out to us:</p>
+    <div class="contact-card">
+      <div class="contact-info">
+        <h3>Online Business Hub</h3>
+        <p>We aim to respond to all privacy-related inquiries within 5 business days.</p>
+        <div class="contact-links">
+          <a class="contact-link" href="mailto:businesshub.comke@gmail.com">
+            <svg viewBox="0 0 14 14" fill="none"><rect x="1" y="2.5" width="12" height="9" rx="1.4" stroke="currentColor" stroke-width="1.2"/><path d="M1 5l6 4 6-4" stroke="currentColor" stroke-width="1.2"/></svg>
+            businesshub.comke@gmail.com
+          </a>
+          <a class="contact-link" href="https://onlinejob-pi.vercel.app/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="5.5" stroke="currentColor" stroke-width="1.2"/><path d="M7 1.5C5.3 3 4.5 5 4.5 7s.8 4 2.5 5.5M7 1.5C8.7 3 9.5 5 9.5 7s-.8 4-2.5 5.5M1.5 7h11" stroke="currentColor" stroke-width="1.2"/></svg>
+            onlinejob-pi.vercel.app
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<!-- Footer -->
+<footer>
+  <p>© 2026 Online Business Hub. All rights reserved.</p>
+  <p>Last updated: <a href="#">March 03, 2026</a></p>
+</footer>
+
+<script>
+  // Scroll reveal
+  const sections = document.querySelectorAll('.section');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+    });
+  }, { threshold: 0.08 });
+  sections.forEach(s => observer.observe(s));
+</script>
+
+</body>
+</html>
