@@ -31,7 +31,6 @@
       min-height: 100vh;
     }
 
-    /* ── Top bar ── */
     header {
       position: sticky;
       top: 0;
@@ -75,7 +74,6 @@
       text-transform: uppercase;
     }
 
-    /* ── Hero ── */
     .hero {
       max-width: 780px;
       margin: 0 auto;
@@ -130,7 +128,6 @@
       background: var(--green);
     }
 
-    /* ── TOC ── */
     .toc-wrap {
       max-width: 780px;
       margin: 0 auto 48px;
@@ -176,7 +173,6 @@
     }
     .toc ol li a:hover { color: var(--gold); }
 
-    /* ── Content ── */
     .content {
       max-width: 780px;
       margin: 0 auto;
@@ -221,7 +217,6 @@
     }
     .section p:last-child { margin-bottom: 0; }
 
-    /* Data cards for lists */
     .data-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
@@ -248,7 +243,6 @@
     }
     .data-card .icon svg { width: 11px; height: 11px; }
 
-    /* Bullet list */
     .bullet-list {
       list-style: none;
       display: flex;
@@ -271,7 +265,6 @@
       flex-shrink: 0;
     }
 
-    /* Rights grid */
     .rights-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
@@ -304,7 +297,6 @@
       margin-bottom: 4px;
     }
 
-    /* Alert / notice box */
     .notice {
       background: rgba(46, 204, 113, 0.07);
       border: 1px solid rgba(46, 204, 113, 0.2);
@@ -319,14 +311,12 @@
     }
     .notice-icon { font-size: 16px; flex-shrink: 0; margin-top: 1px; }
 
-    /* Divider */
     .divider {
       border: none;
       border-top: 1px solid var(--border);
       margin: 40px 0;
     }
 
-    /* Contact card */
     .contact-card {
       background: linear-gradient(135deg, rgba(245,197,66,0.08) 0%, rgba(46,204,113,0.05) 100%);
       border: 1px solid var(--border);
@@ -364,7 +354,6 @@
     .contact-link:hover { border-color: var(--gold); color: var(--gold); }
     .contact-link svg { width: 14px; height: 14px; opacity: .7; }
 
-    /* Footer */
     footer {
       border-top: 1px solid var(--border);
       padding: 24px 2rem;
@@ -379,7 +368,6 @@
     footer p { font-size: 12px; color: var(--muted); }
     footer a { color: var(--gold); text-decoration: none; }
 
-    /* Scroll reveal */
     .section { opacity: 0; transform: translateY(20px); transition: opacity .5s ease, transform .5s ease; }
     .section.visible { opacity: 1; transform: translateY(0); }
 
@@ -392,7 +380,6 @@
 </head>
 <body>
 
-<!-- Header -->
 <header>
   <a class="logo" href="https://onlinejob-pi.vercel.app/">
     <div class="logo-icon">
@@ -408,7 +395,6 @@
   <span class="badge">Legal Document</span>
 </header>
 
-<!-- Hero -->
 <section class="hero">
   <div class="hero-eyebrow">Privacy Policy</div>
   <h1>Your data, our <em>commitment</em></h1>
@@ -419,7 +405,6 @@
   </div>
 </section>
 
-<!-- Table of Contents -->
 <div class="toc-wrap">
   <div class="toc">
     <div class="toc-title">Contents</div>
@@ -439,10 +424,8 @@
   </div>
 </div>
 
-<!-- Content -->
 <main class="content">
 
-  <!-- 1. Information We Collect -->
   <div class="section" id="s1">
     <div class="section-header">
       <div class="section-num">01</div>
@@ -472,7 +455,6 @@
 
   <hr class="divider" />
 
-  <!-- 2. How We Use Your Information -->
   <div class="section" id="s2">
     <div class="section-header">
       <div class="section-num">02</div>
@@ -482,7 +464,7 @@
     <ul class="bullet-list">
       <li>Create and manage your account</li>
       <li>Verify your identity and prevent fraud</li>
-      <li>Process withdrawals and payments</li>
+      <li>Process withdrawals directly to your registered M-Pesa number, using your phone number and National ID number to confirm a match with your account</li>
       <li>Facilitate task allocation and service delivery</li>
       <li>Communicate important updates and notifications</li>
       <li>Improve our website and overall user experience</li>
@@ -492,7 +474,6 @@
 
   <hr class="divider" />
 
-  <!-- 3. Sharing of Information -->
   <div class="section" id="s3">
     <div class="section-header">
       <div class="section-num">03</div>
@@ -513,7 +494,6 @@
 
   <hr class="divider" />
 
-  <!-- 4. Data Security -->
   <div class="section" id="s4">
     <div class="section-header">
       <div class="section-num">04</div>
@@ -525,7 +505,6 @@
 
   <hr class="divider" />
 
-  <!-- 5. Data Retention -->
   <div class="section" id="s5">
     <div class="section-header">
       <div class="section-num">05</div>
@@ -542,7 +521,6 @@
 
   <hr class="divider" />
 
-  <!-- 6. Cookies -->
   <div class="section" id="s6">
     <div class="section-header">
       <div class="section-num">06</div>
@@ -554,7 +532,6 @@
 
   <hr class="divider" />
 
-  <!-- 7. Your Rights -->
   <div class="section" id="s7">
     <div class="section-header">
       <div class="section-num">07</div>
@@ -573,7 +550,6 @@
 
   <hr class="divider" />
 
-  <!-- 8. Children's Privacy -->
   <div class="section" id="s8">
     <div class="section-header">
       <div class="section-num">08</div>
@@ -588,7 +564,6 @@
 
   <hr class="divider" />
 
-  <!-- 9. Third-Party Links -->
   <div class="section" id="s9">
     <div class="section-header">
       <div class="section-num">09</div>
@@ -599,7 +574,6 @@
 
   <hr class="divider" />
 
-  <!-- 10. Policy Changes -->
   <div class="section" id="s10">
     <div class="section-header">
       <div class="section-num">10</div>
@@ -610,7 +584,6 @@
 
   <hr class="divider" />
 
-  <!-- 11. Contact Us -->
   <div class="section" id="s11">
     <div class="section-header">
       <div class="section-num">11</div>
@@ -637,14 +610,12 @@
 
 </main>
 
-<!-- Footer -->
 <footer>
   <p>© 2026 Online Business Hub. All rights reserved.</p>
-  <p>Last updated: <a href="#">March 03, 2026</a></p>
+  <p>Last updated: <a href="#">June 19, 2026</a></p>
 </footer>
 
 <script>
-  // Scroll reveal
   const sections = document.querySelectorAll('.section');
   const observer = new IntersectionObserver(entries => {
     entries.forEach(e => {
