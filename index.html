@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -15,8 +16,8 @@
       --text: #202124;
       --secondary: #5f6368;
       --border: #dadce0;
+      --link: #1a73e8;
       --background: #ffffff;
-      --soft: #f8f9fa;
     }
 
     * {
@@ -50,6 +51,20 @@
       font-weight: 500;
     }
 
+    .legal-nav {
+      border-bottom: 1px solid var(--border);
+      padding: 14px 24px;
+    }
+
+    .legal-nav-inner {
+      max-width: 760px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 14px;
+    }
+
     main {
       max-width: 760px;
       margin: 0 auto;
@@ -65,18 +80,25 @@
       margin: 0 0 12px;
     }
 
-    .updated {
-      color: var(--secondary);
-      font-size: 14px;
-      margin-bottom: 48px;
-    }
-
     h2 {
       font-family: "Google Sans", Arial, sans-serif;
       font-size: 22px;
       font-weight: 500;
       line-height: 1.35;
       margin: 42px 0 16px;
+    }
+
+    h3 {
+      font-family: "Google Sans", Arial, sans-serif;
+      font-size: 18px;
+      font-weight: 500;
+      margin: 28px 0 12px;
+    }
+
+    .updated {
+      color: var(--secondary);
+      font-size: 14px;
+      margin-bottom: 48px;
     }
 
     p {
@@ -92,11 +114,21 @@
       margin-bottom: 8px;
     }
 
+    a {
+      color: var(--link);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
     .notice {
-      background: var(--soft);
-      border-left: 3px solid #202124;
-      padding: 16px 18px;
+      border-left: 3px solid var(--border);
+      padding: 14px 18px;
       margin: 24px 0;
+      color: var(--secondary);
+      background: #fafafa;
     }
 
     footer {
@@ -110,11 +142,6 @@
 
     footer p {
       margin-bottom: 8px;
-    }
-
-    a {
-      color: var(--text);
-      text-decoration: underline;
     }
 
     @media (max-width: 600px) {
@@ -138,6 +165,10 @@
       body {
         font-size: 15px;
       }
+
+      .legal-nav {
+        padding: 12px 20px;
+      }
     }
   </style>
 </head>
@@ -148,6 +179,15 @@
   <div class="brand">GWENO Hub</div>
 </header>
 
+<nav class="legal-nav">
+  <div class="legal-nav-inner">
+    <a href="https://swastaskhub.github.io/terms-/">Terms & Conditions</a>
+    <a href="https://swastaskhub.github.io/privacy/">Privacy Policy</a>
+    <a href="https://swastaskhub.github.io/conduct/">Conduct Policy</a>
+    <a href="mailto:businesshub.comke@gmail.com">Support</a>
+  </div>
+</nav>
+
 <main>
 
   <h1>Privacy Policy</h1>
@@ -155,203 +195,382 @@
   <p class="updated">Last updated: June 19, 2026</p>
 
   <p>
-    GWENO Hub respects your privacy and is committed to handling personal
-    information responsibly. This Privacy Policy explains what information
-    we collect, how we use it, how we protect it, and the choices available
-    to you when using our platform.
+    GWENO Hub respects the privacy of people who use its website and services.
+    This Privacy Policy explains how information may be collected, used,
+    protected, retained, and disclosed when you access or use GWENO Hub.
   </p>
 
   <p>
-    GWENO Hub operates internationally. The processing of personal
-    information may therefore be subject to different mandatory requirements
-    depending on where a user is located or where a service is provided.
+    This Policy applies to users accessing GWENO Hub from different countries
+    and regions. Depending on where you live and how you use the platform,
+    additional rights or requirements may apply.
+  </p>
+
+  <p>
+    By creating an account or using GWENO Hub, you acknowledge that you have
+    read this Privacy Policy. If you do not agree with the practices described
+    here, you should discontinue use of the platform.
   </p>
 
   <h2>1. Information We Collect</h2>
 
   <p>
-    We may collect information that is necessary to create and operate your
-    account and provide our services.
+    We may collect information that you provide directly to us when creating
+    an account, completing your profile, using tasks, requesting services,
+    contacting support, or otherwise interacting with GWENO Hub.
+  </p>
+
+  <h3>Information you provide</h3>
+
+  <ul>
+    <li>Full name and account details.</li>
+    <li>Email address.</li>
+    <li>Telephone number.</li>
+    <li>National identification information where required for verification.</li>
+    <li>Tax or related identification information where required.</li>
+    <li>Payment and withdrawal information.</li>
+    <li>Account credentials and authentication information.</li>
+    <li>Information contained in support requests or other communications.</li>
+  </ul>
+
+  <h3>Technical information</h3>
+
+  <p>
+    When you access GWENO Hub, certain technical information may be collected
+    automatically, depending on the technologies used by the platform.
   </p>
 
   <ul>
-    <li>Full name;</li>
-    <li>Email address;</li>
-    <li>Phone number;</li>
-    <li>National identification information where required;</li>
-    <li>Tax or identification information where required;</li>
-    <li>Payment and withdrawal information;</li>
-    <li>Account credentials and security information;</li>
-    <li>Task activity and transaction information; and</li>
-    <li>Information you voluntarily provide when contacting support.</li>
+    <li>IP address.</li>
+    <li>Browser type and version.</li>
+    <li>Device information.</li>
+    <li>Operating system information.</li>
+    <li>Pages and features accessed.</li>
+    <li>Approximate usage times and activity logs.</li>
+    <li>Cookies and similar technologies.</li>
   </ul>
 
+  <h2>2. Information You Provide Voluntarily</h2>
+
   <p>
-    We may also automatically collect technical information such as IP
-    address, browser type, device information, operating system, pages
-    visited, platform activity, and similar technical information.
+    You may voluntarily provide additional information when contacting support,
+    completing tasks, reporting a problem, submitting feedback, participating
+    in platform activities, or communicating with GWENO Hub.
   </p>
 
-  <h2>2. How We Use Information</h2>
+  <p>
+    You should avoid sending passwords, PINs, OTP codes, or other unnecessary
+    confidential security information through support messages.
+  </p>
+
+  <h2>3. How We Use Information</h2>
 
   <p>
-    We use information where reasonably necessary to operate, secure, and
-    improve GWENO Hub.
+    We use information for purposes reasonably necessary to operate,
+    administer, protect, and improve GWENO Hub.
   </p>
 
   <ul>
-    <li>Create and manage user accounts;</li>
-    <li>Verify account ownership and prevent fraud;</li>
-    <li>Process tasks, earnings, and withdrawals;</li>
-    <li>Maintain platform security;</li>
-    <li>Provide customer support;</li>
-    <li>Send important account and service communications;</li>
-    <li>Improve platform functionality and performance;</li>
-    <li>Investigate suspicious or unauthorized activity; and</li>
-    <li>Meet applicable legal and regulatory requirements.</li>
+    <li>Create and manage user accounts.</li>
+    <li>Verify account information and account ownership.</li>
+    <li>Provide tasks and platform services.</li>
+    <li>Review task submissions.</li>
+    <li>Process eligible earnings and withdrawals.</li>
+    <li>Detect and prevent fraud and unauthorized activity.</li>
+    <li>Maintain platform security.</li>
+    <li>Respond to customer support requests.</li>
+    <li>Send important service communications.</li>
+    <li>Improve website functionality and user experience.</li>
+    <li>Monitor technical performance and reliability.</li>
+    <li>Investigate suspected misuse or violations.</li>
+    <li>Meet applicable legal or regulatory obligations.</li>
   </ul>
 
-  <h2>3. Phone Numbers and Payment Information</h2>
+  <h2>4. Account Verification</h2>
 
   <p>
-    Phone numbers submitted during registration are securely stored within
-    the GWENO Hub system and associated with the relevant account.
+    Some services may require verification of information associated with your
+    account. Verification may be used to protect account security, prevent
+    fraud, confirm ownership, process certain transactions, or satisfy
+    applicable requirements.
   </p>
 
   <p>
-    We may use account information, including phone and identification
-    information where required, to verify account ownership and support
-    authorized payment or withdrawal processes.
+    If information supplied during verification is inaccurate or cannot be
+    reasonably confirmed, access to certain services may be restricted until
+    the matter is resolved.
   </p>
 
-  <div class="notice">
-    GWENO Hub does not require users to send sensitive account information
-    through unofficial communication channels. Never provide passwords,
-    PINs, OTP codes, or other security credentials to someone claiming to
-    represent GWENO Hub through an unofficial channel.
-  </div>
+  <h2>5. Payment and Withdrawal Information</h2>
 
-  <h2>4. Sharing Information</h2>
+  <p>
+    Where you request a payment or withdrawal, information necessary to process
+    the transaction may be used for that purpose.
+  </p>
+
+  <p>
+    Payment information may be processed through relevant payment or financial
+    service providers. Such providers may process information under their own
+    terms and privacy practices.
+  </p>
+
+  <p>
+    GWENO Hub does not require users to disclose passwords, PINs, or OTP codes
+    to customer care representatives for normal payment processing.
+  </p>
+
+  <h2>6. Sharing of Information</h2>
 
   <p>
     GWENO Hub does not sell or rent personal information as a commercial
-    data product.
+    product.
   </p>
 
   <p>
-    Information may be shared where reasonably necessary with trusted
-    service providers that support platform operations, payment processing,
-    security, hosting, communications, or other legitimate services.
+    Information may be shared where reasonably necessary to operate the
+    platform or provide requested services, including with:</p>
+
+  <ul>
+    <li>Payment and financial service providers.</li>
+    <li>Hosting and infrastructure providers.</li>
+    <li>Authentication and security providers.</li>
+    <li>Technical service providers.</li>
+    <li>Professional advisers where appropriate.</li>
+    <li>Authorities or institutions where disclosure is required or permitted.</li>
+  </ul>
+
+  <p>
+    Service providers receiving information for platform operations are
+    expected to handle information appropriately and only for legitimate
+    purposes.
+  </p>
+
+  <h2>7. Legal and Safety Disclosures</h2>
+
+  <p>
+    Information may be disclosed where reasonably necessary to comply with a
+    lawful request, protect users, investigate fraud, protect the platform,
+    address security incidents, enforce applicable agreements, or respond to
+    unlawful activity.
   </p>
 
   <p>
-    Information may also be disclosed when required to comply with valid
-    legal obligations, protect users, investigate fraud or security
-    incidents, or protect the rights and property of GWENO Hub.
+    Where appropriate and legally permitted, disclosures will be limited to
+    information reasonably necessary for the relevant purpose.
   </p>
 
-  <h2>5. Data Security</h2>
+  <h2>8. Data Security</h2>
 
   <p>
-    We use reasonable technical, administrative, and organizational measures
-    designed to protect personal information against unauthorized access,
-    loss, misuse, alteration, or disclosure.
+    GWENO Hub uses reasonable administrative, technical, and organizational
+    measures designed to protect personal information against unauthorized
+    access, misuse, loss, alteration, disclosure, or destruction.
   </p>
 
   <p>
-    However, no electronic transmission or storage system can be guaranteed
-    to be completely secure. Users should also protect their passwords and
-    account credentials.
+    Security measures may include access controls, authentication procedures,
+    system monitoring, secure storage practices, and other safeguards
+    appropriate to the nature of the information and platform.
   </p>
-
-  <h2>6. Data Retention</h2>
 
   <p>
-    We retain personal information for as long as reasonably necessary for
-    the purposes described in this Policy, including providing services,
-    maintaining records, resolving disputes, preventing fraud, protecting
-    security, and meeting applicable obligations.
+    No electronic system, internet transmission, or storage environment can be
+    guaranteed to be completely secure. Users should therefore also take
+    reasonable precautions to protect their accounts.
   </p>
 
-  <h2>7. Cookies and Technical Technologies</h2>
+  <h2>9. Cookies and Similar Technologies</h2>
 
   <p>
     GWENO Hub may use cookies and similar technologies to maintain sessions,
-    remember preferences, improve functionality, analyze performance, and
-    support platform security.
+    remember preferences, support functionality, understand platform usage,
+    and improve performance.
   </p>
 
   <p>
     You may control cookies through your browser settings. Disabling certain
-    cookies may affect some platform features.
+    cookies may affect the availability or functionality of some features.
   </p>
 
-  <h2>8. Your Privacy Rights</h2>
+  <h2>10. Communications</h2>
 
   <p>
-    Depending on applicable requirements, you may have rights concerning
-    personal information held by GWENO Hub, including the ability to request
-    access, correction, deletion, restriction, or other available forms of
-    control over your information.
-  </p>
-
-  <p>
-    Requests should be made through official GWENO Hub support channels.
-    We may need to verify your identity before processing a request.
-  </p>
-
-  <h2>9. Children's Privacy</h2>
-
-  <p>
-    GWENO Hub services are intended for individuals who are at least
-    18 years old unless a particular service expressly provides otherwise.
-    We do not knowingly seek to collect personal information from children
-    who are not permitted to use the relevant service.
+    GWENO Hub may send service-related communications by email, platform
+    notifications, or other appropriate channels.
   </p>
 
   <p>
-    If we become aware that information has been collected from an
-    individual who is not eligible to use the service, we may take
-    appropriate steps to remove the information where required.
-  </p>
-
-  <h2>10. International Users</h2>
-
-  <p>
-    Because GWENO Hub may be accessed from different countries, personal
-    information may be processed or stored in locations different from
-    the country in which you live.
+    These communications may include account information, security notices,
+    task information, transaction updates, maintenance announcements, policy
+    changes, or support responses.
   </p>
 
   <p>
-    Where required, appropriate safeguards will be applied to international
-    processing and transfers of personal information.
+    You should keep your registered email address and other account information
+    current so that important communications can reach you.
   </p>
 
-  <h2>11. Changes to This Policy</h2>
+  <h2>11. Data Retention</h2>
 
   <p>
-    We may update this Privacy Policy from time to time. The updated version
-    will be published on this page with a revised date.
+    Personal information may be retained for as long as reasonably necessary
+    for the purposes described in this Policy.
+  </p>
+
+  <p>This may include periods necessary to:</p>
+
+  <ul>
+    <li>Maintain your account.</li>
+    <li>Provide services.</li>
+    <li>Process transactions.</li>
+    <li>Resolve disputes.</li>
+    <li>Investigate security or fraud issues.</li>
+    <li>Maintain appropriate business records.</li>
+    <li>Meet applicable legal or regulatory requirements.</li>
+  </ul>
+
+  <p>
+    When information is no longer reasonably required, it may be deleted,
+    anonymized, or otherwise handled in accordance with applicable retention
+    practices.
+  </p>
+
+  <h2>12. Your Privacy Rights</h2>
+
+  <p>
+    Depending on your jurisdiction and applicable requirements, you may have
+    rights relating to your personal information.
+  </p>
+
+  <ul>
+    <li>Request access to information held about you.</li>
+    <li>Request correction of inaccurate information.</li>
+    <li>Request deletion where applicable.</li>
+    <li>Object to certain processing activities.</li>
+    <li>Request restriction of certain processing.</li>
+    <li>Withdraw consent where processing is based on consent.</li>
+    <li>Request information about how your data is handled.</li>
+  </ul>
+
+  <p>
+    Some requests may be subject to verification, legal limitations, or
+    legitimate reasons for retaining particular information.
+  </p>
+
+  <h2>13. International Users</h2>
+
+  <p>
+    GWENO Hub may be accessed by users in different countries. Information
+    associated with an account may therefore be processed through systems,
+    providers, or infrastructure located in a country other than the country
+    where the user resides.
   </p>
 
   <p>
-    Your continued use of GWENO Hub after an updated Policy becomes effective
-    means that you acknowledge the revised Policy to the extent permitted
-    by applicable requirements.
+    Where information is transferred or processed across jurisdictions,
+    reasonable measures may be applied to protect it and to meet applicable
+    requirements.
   </p>
 
-  <h2>12. Contact Us</h2>
+  <h2>14. Children's Privacy</h2>
 
   <p>
-    If you have questions, concerns, or requests concerning this Privacy
-    Policy or your personal information, contact GWENO Hub through its
-    official support channels.
+    GWENO Hub is not intended for individuals who are below the minimum age
+    required to use the platform. Unless otherwise permitted by applicable
+    requirements, users should be at least 18 years old.
   </p>
 
   <p>
-    We aim to respond to legitimate privacy-related requests within a
-    reasonable period.
+    We do not knowingly seek to collect personal information from children in
+    circumstances where such collection is prohibited.
+  </p>
+
+  <h2>15. Third-Party Websites and Services</h2>
+
+  <p>
+    GWENO Hub may contain links to external websites or services. Those
+    websites may have their own privacy policies and practices.
+  </p>
+
+  <p>
+    GWENO Hub is not responsible for the privacy practices of third-party
+    websites that it does not control. Users should review the relevant
+    privacy information before submitting personal information to external
+    services.
+  </p>
+
+  <h2>16. Account Security</h2>
+
+  <p>
+    Users should protect their login information and immediately report
+    suspected unauthorized account activity.
+  </p>
+
+  <p>
+    GWENO Hub staff will not request your password, PIN, OTP, or other
+    authentication credentials through unofficial communication channels.
+  </p>
+
+  <h2>17. Fraud and Security Investigations</h2>
+
+  <p>
+    GWENO Hub may process relevant account and technical information when
+    investigating suspected fraud, unauthorized access, manipulation,
+    security incidents, misuse of the platform, or other activity that may
+    threaten users or platform integrity.
+  </p>
+
+  <p>
+    Such processing is intended to protect the platform, its users, and the
+    reliability of its services.
+  </p>
+
+  <h2>18. Changes to This Privacy Policy</h2>
+
+  <p>
+    This Privacy Policy may be updated periodically. Changes may be made to
+    reflect new services, technical developments, operational practices,
+    security improvements, or applicable requirements.
+  </p>
+
+  <p>
+    The revised version will be published on this page with an updated date.
+    Users should review this page periodically for changes.
+  </p>
+
+  <h2>19. Contact Us</h2>
+
+  <p>
+    If you have questions, concerns, requests, or complaints regarding privacy
+    or personal information, contact GWENO Hub through the official support
+    channels.
+  </p>
+
+  <p>
+    Email:
+    <a href="mailto:businesshub.comke@gmail.com">
+      businesshub.comke@gmail.com
+    </a>
+  </p>
+
+  <p>
+    WhatsApp:
+    <a href="https://wa.me/254765772203"
+       target="_blank"
+       rel="noopener noreferrer">
+      Contact GWENO Hub Support on WhatsApp
+    </a>
+  </p>
+
+  <p>
+    You may also review the
+    <a href="https://swastaskhub.github.io/terms-/">
+      Terms & Conditions
+    </a>
+    and
+    <a href="https://swastaskhub.github.io/conduct/">
+      Customer Conduct & Suspension Policy
+    </a>.
   </p>
 
 </main>
@@ -360,19 +579,36 @@
   <p>© 2026 GWENO Hub. All rights reserved.</p>
 
   <p>
-    <a href="mailto:businesshub.comke@gmail.com">
-      businesshub.comke@gmail.com
+    <a href="https://swastaskhub.github.io/terms-/">
+      Terms & Conditions
+    </a>
+    &nbsp;·&nbsp;
+
+    <a href="https://swastaskhub.github.io/privacy/">
+      Privacy Policy
+    </a>
+    &nbsp;·&nbsp;
+
+    <a href="https://swastaskhub.github.io/conduct/">
+      Conduct Policy
     </a>
   </p>
 
-<p>
-  <a href="https://swastaskhub.github.io/terms-/"
-     target="_blank"
-     rel="noopener noreferrer">
-    Terms and Conditions
-  </a>
-</p>
+  <p>
+    Support:
+    <a href="mailto:businesshub.comke@gmail.com">
+      businesshub.comke@gmail.com
+    </a>
+    &nbsp;·&nbsp;
+
+    <a href="https://wa.me/254765772203"
+       target="_blank"
+       rel="noopener noreferrer">
+      WhatsApp Support
+    </a>
+  </p>
 </footer>
 
 </body>
 </html>
+```
